@@ -613,7 +613,12 @@
     "tel": "502684261",
     "email": "agnieszkastawecka77@gmail.com",
     "paczkomat": "ZCN02M",
-    "size": "B"
+    "size": "B",
+    "dpd": {
+      "street": "3-go Pułku Piechoty 13",
+      "zip": "78-520",
+      "city": "Złocieniec"
+    }
   },
   {
     "imie": "Agnieszka",
@@ -2807,7 +2812,12 @@
     "tel": "663939214",
     "email": "a.walkiewicz1984@gmail.com",
     "paczkomat": "KWA03M",
-    "size": "B"
+    "size": "B",
+    "dpd": {
+      "street": "Kozłów 14",
+      "zip": "55-080",
+      "city": "Kąty Wrocławskie"
+    }
   },
   {
     "imie": "Anna",
@@ -6126,7 +6136,7 @@
     "nazw": "Berdyszak",
     "tel": "501144692",
     "email": "eberdyszak@gmail.com",
-    "paczkomat": "KARPOWICZA 12 SZCZECIN",
+    "paczkomat": "SZC14APP",
     "size": "B"
   },
   {
@@ -8692,7 +8702,7 @@
     "nazw": "Dudzicz",
     "tel": "501552041",
     "email": "dud-asia@wp.pl",
-    "paczkomat": "SUS02M",
+    "paczkomat": "SUS04M",
     "size": "B"
   },
   {
@@ -11605,6 +11615,14 @@
   },
   {
     "imie": "Magdalena",
+    "nazw": "Sarna",
+    "tel": "516084004",
+    "email": "m.lena75@wp.pl",
+    "paczkomat": "BUS10M",
+    "size": "B"
+  },
+  {
+    "imie": "Magdalena",
     "nazw": "Sawicka",
     "tel": "513146827",
     "email": "magdalena.kamrowska.82 wp.pl",
@@ -11933,6 +11951,19 @@
     "email": "mjw.6@o2.pl",
     "paczkomat": "ROD01M",
     "size": "B"
+  },
+  {
+    "imie": "Małgorzata",
+    "nazw": "Kożuchowska",
+    "tel": "604753087",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Rzeszotary-Chwały 42",
+      "zip": "09-204",
+      "city": "Rościszewo"
+    }
   },
   {
     "imie": "Małgorzata",
@@ -12300,6 +12331,19 @@
     "email": "radzieja1@wp.pl",
     "paczkomat": "PDR01BAPP",
     "size": "B"
+  },
+  {
+    "imie": "Małgorzata",
+    "nazw": "Rożek",
+    "tel": "501280106",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Mała Wieś 21",
+      "zip": "26-803",
+      "city": "Promna"
+    }
   },
   {
     "imie": "Małgorzata",
@@ -12685,6 +12729,19 @@
   },
   {
     "imie": "Maria",
+    "nazw": "Kozioł",
+    "tel": "662503876",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Siedlecka 41",
+      "zip": "08-117",
+      "city": "Wodynie"
+    }
+  },
+  {
+    "imie": "Maria",
     "nazw": "Krawczyk",
     "tel": "504021323",
     "email": "terka44@gmail.com",
@@ -12876,7 +12933,12 @@
     "tel": "695179282",
     "email": "zabulka2008@wp.pl",
     "paczkomat": "KOD06M",
-    "size": "B"
+    "size": "B",
+    "dpd": {
+      "street": "Drzewicka 5/4",
+      "zip": "66-470",
+      "city": "Kostrzyn Nad Odrą"
+    }
   },
   {
     "imie": "Mariola",
@@ -13230,6 +13292,19 @@
   },
   {
     "imie": "Marzena",
+    "nazw": "Gajownik",
+    "tel": "608466552",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Małachowskiego 9/30",
+      "zip": "18-400",
+      "city": "Łomża"
+    }
+  },
+  {
+    "imie": "Marzena",
     "nazw": "Idzikowska",
     "tel": "661071973",
     "email": "idzikowska44@gmail.com",
@@ -13242,6 +13317,14 @@
     "tel": "513699600",
     "email": "marzena.jeznach@gmail.com",
     "paczkomat": "SCH04A",
+    "size": "B"
+  },
+  {
+    "imie": "Marzena",
+    "nazw": "Kowalczuk",
+    "tel": "605424903",
+    "email": "marzena.kowalczuk.66@wp.pl",
+    "paczkomat": "PRT02M",
     "size": "B"
   },
   {
@@ -15270,6 +15353,19 @@
   },
   {
     "imie": "Urszula",
+    "nazw": "Mulka",
+    "tel": "694071340",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Doboszowice 33",
+      "zip": "57-230",
+      "city": "Kamieniec Ząbkowicki 33"
+    }
+  },
+  {
+    "imie": "Urszula",
     "nazw": "Pankowska",
     "tel": "721453144",
     "email": "u.pankowska@op.pl",
@@ -15467,14 +15563,6 @@
     "tel": "691846102",
     "email": "wiesia19.1973@o2.pl",
     "paczkomat": "OLS18M",
-    "size": "B"
-  },
-  {
-    "imie": "Wiesława",
-    "nazw": "Janiczek",
-    "tel": "600293171",
-    "email": "domi_lp@wp.pl",
-    "paczkomat": "SWI11M",
     "size": "B"
   },
   {
@@ -15787,6 +15875,14 @@
       "zip": "87-214",
       "city": "Płużnica"
     }
+  },
+  {
+    "imie": "Władysława",
+    "nazw": "Janiczek",
+    "tel": "600293171",
+    "email": "domi_lp@wp.pl",
+    "paczkomat": "SWI23M",
+    "size": "B"
   },
   {
     "imie": "Władysława",
