@@ -1941,6 +1941,19 @@
   },
   {
     "imie": "Anna",
+    "nazw": "Derkacz",
+    "tel": "607999796",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Wólka Nosowska 121",
+      "zip": "08-205",
+      "city": "Stara Kornica"
+    }
+  },
+  {
+    "imie": "Anna",
     "nazw": "Droszcz",
     "tel": "607104304",
     "email": "",
@@ -6350,6 +6363,19 @@
     "email": "ewajalo25@gmail.com",
     "paczkomat": "DWA02M",
     "size": "B"
+  },
+  {
+    "imie": "Ewa",
+    "nazw": "Jarosiewicz",
+    "tel": "692550196",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Podgórska 54",
+      "zip": "34-300",
+      "city": "Żywiec"
+    }
   },
   {
     "imie": "Ewa",
