@@ -17,7 +17,7 @@
   },
   {
     "imie": "Aga",
-    "nazw": "Kwiatkowska",
+    "nazw": "Kwiat",
     "tel": "880325903",
     "email": "xaga78x@ineria.pl",
     "paczkomat": "KIS01A",
@@ -374,7 +374,7 @@
   },
   {
     "imie": "Agnieszka",
-    "nazw": "Kwiat",
+    "nazw": "Kwiatkowska",
     "tel": "663246365",
     "email": "againo@wp.pl",
     "paczkomat": "INO09N",
@@ -1157,6 +1157,19 @@
     "email": "p.dorota@onet.eu",
     "paczkomat": "DZL07M",
     "size": "B"
+  },
+  {
+    "imie": "Alicja",
+    "nazw": "Łuczak",
+    "tel": "693863781",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Kociszew 32",
+      "zip": "97-425",
+      "city": "Zelów"
+    }
   },
   {
     "imie": "Alicja",
@@ -9069,6 +9082,19 @@
   },
   {
     "imie": "Joanna",
+    "nazw": "Stetzka",
+    "tel": "606365696",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Krasnołęka 3/7",
+      "zip": "82-220",
+      "city": "Stare Pole"
+    }
+  },
+  {
+    "imie": "Joanna",
     "nazw": "Świtek",
     "tel": "667356761",
     "email": "zieba.asia82@wp.pl",
@@ -12747,6 +12773,19 @@
   },
   {
     "imie": "Maria",
+    "nazw": "Kołodziejczyk",
+    "tel": "784043703",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Brzezińskiego 10",
+      "zip": "30-198",
+      "city": "Kraków"
+    }
+  },
+  {
+    "imie": "Maria",
     "nazw": "Kowalewska",
     "tel": "667967696",
     "email": "mariakowalewska@op.pl",
@@ -13869,7 +13908,12 @@
     "tel": "601288112",
     "email": "kucharczyk.monika111@wp.pl",
     "paczkomat": "SUS02M",
-    "size": "B"
+    "size": "B",
+    "dpd": {
+      "street": "Słowiańska 3",
+      "zip": "14-240",
+      "city": "Susz"
+    }
   },
   {
     "imie": "Monika",
@@ -14887,6 +14931,19 @@
     "email": "sylwia572@op.pl",
     "paczkomat": "NSO01N",
     "size": "B"
+  },
+  {
+    "imie": "Sylwia",
+    "nazw": "Frankowska",
+    "tel": "665660140",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Dąbrówka Kujawska 36",
+      "zip": "86-060",
+      "city": "Nowa Wieś Wielka"
+    }
   },
   {
     "imie": "Sylwia",
