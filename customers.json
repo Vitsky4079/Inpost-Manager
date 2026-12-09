@@ -2319,6 +2319,19 @@
   },
   {
     "imie": "Anna",
+    "nazw": "Lach",
+    "tel": "501625908",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Biała Kopiec 61",
+      "zip": "98-350",
+      "city": "Biała"
+    }
+  },
+  {
+    "imie": "Anna",
     "nazw": "Lipińska",
     "tel": "798759210",
     "email": "andzia.1319@wp.pl",
@@ -13273,7 +13286,12 @@
     "tel": "664984427",
     "email": "nadiartmr@gmail.com",
     "paczkomat": "KOB01N",
-    "size": "B"
+    "size": "B",
+    "dpd": {
+      "street": "Andrzeja Frycza-Modrzewskiego 3",
+      "zip": "05-230",
+      "city": "Kobyłka"
+    }
   },
   {
     "imie": "Marta",
