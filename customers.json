@@ -5134,6 +5134,14 @@
   },
   {
     "imie": "Dorota",
+    "nazw": "Piotrkowska",
+    "tel": "605969001",
+    "email": "dorota.piotrowska124@gmail.com",
+    "paczkomat": "TRN03M",
+    "size": "B"
+  },
+  {
+    "imie": "Dorota",
     "nazw": "Piotrowska",
     "tel": "509976429",
     "email": "dorota.piotrowska12@o2.pl",
@@ -11283,6 +11291,14 @@
       "zip": "82-220",
       "city": "Stare Pole"
     }
+  },
+  {
+    "imie": "Lucyna",
+    "nazw": "Kwartnik",
+    "tel": "664754347",
+    "email": "ikwartnik@op.pl",
+    "paczkomat": "SYS02M",
+    "size": "B"
   },
   {
     "imie": "Lucyna",
