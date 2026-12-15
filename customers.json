@@ -2091,6 +2091,19 @@
   },
   {
     "imie": "Anna",
+    "nazw": "Grzegorzak",
+    "tel": "663789664",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Moniuszki 3",
+      "zip": "36-200",
+      "city": "Brzozów"
+    }
+  },
+  {
+    "imie": "Anna",
     "nazw": "Habiak",
     "tel": "667217491",
     "email": "aniahabiak05@wp.pl",
@@ -2418,6 +2431,19 @@
       "street": "Stary Kisielin-Dojazdowa 23",
       "zip": "66-002",
       "city": "Zielona Góra"
+    }
+  },
+  {
+    "imie": "Anna",
+    "nazw": "Mikos",
+    "tel": "608686162",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Bartnicza 28",
+      "zip": "62-007",
+      "city": "Biskupice"
     }
   },
   {
@@ -3925,6 +3951,19 @@
     "email": "beataw@poczta.onet.pl",
     "paczkomat": "JED04M",
     "size": "B"
+  },
+  {
+    "imie": "Beata",
+    "nazw": "Wójtowicz",
+    "tel": "660121825",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Dobrzechów 126c",
+      "zip": "38-100",
+      "city": "Strzyżów"
+    }
   },
   {
     "imie": "Beata",
@@ -9299,6 +9338,19 @@
   },
   {
     "imie": "Jolanta",
+    "nazw": "Chudycz",
+    "tel": "509208556",
+    "email": "",
+    "paczkomat": "",
+    "size": "B",
+    "dpd": {
+      "street": "Długa 19",
+      "zip": "22-220",
+      "city": "Hanna"
+    }
+  },
+  {
+    "imie": "Jolanta",
     "nazw": "Cieżak",
     "tel": "600520154",
     "email": "jolaciezak@gmail.com",
@@ -13749,14 +13801,6 @@
     }
   },
   {
-    "imie": "Monia",
-    "nazw": "Monik",
-    "tel": "733569529",
-    "email": "bystra6@o2.pl",
-    "paczkomat": "DWORCOWA 4 TCZEW",
-    "size": "B"
-  },
-  {
     "imie": "Monika",
     "nazw": "Białobrzeska",
     "tel": "600559117",
@@ -14004,6 +14048,14 @@
   },
   {
     "imie": "Monika",
+    "nazw": "Pałubińska",
+    "tel": "733569529",
+    "email": "bystra6@o2.pl",
+    "paczkomat": "TCZ09M",
+    "size": "B"
+  },
+  {
+    "imie": "Monika",
     "nazw": "Piątkowska",
     "tel": "783523651",
     "email": "",
@@ -14248,6 +14300,14 @@
     "tel": "728816804",
     "email": "a.drelichowska@poczta.fm",
     "paczkomat": "WRO74M",
+    "size": "B"
+  },
+  {
+    "imie": "Ola",
+    "nazw": "Suar",
+    "tel": "510982248",
+    "email": "ola.suar@gmail.com",
+    "paczkomat": "KAT72M",
     "size": "B"
   },
   {
@@ -15276,7 +15336,12 @@
     "tel": "600234247",
     "email": "mystkowskat@gmail.com",
     "paczkomat": "PRN04M",
-    "size": "B"
+    "size": "B",
+    "dpd": {
+      "street": "Poziomkowa 16B/20",
+      "zip": "06-300",
+      "city": "Przasnysz"
+    }
   },
   {
     "imie": "Teresa",
